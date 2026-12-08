@@ -99,7 +99,7 @@ Under Swedish work environment regulations (Arbetsmiljöverkets föreskrifter, A
 - Eye examination: covered by the company, in addition to the glasses allowance. Inform your manager and book an examination at any optician.
 - Glasses: the company covers the vision correction required for your screen work, as prescribed following the vision examination.
 - Upgrades: if you choose a more expensive pair, the company pays up to SEK 4000 per pair — the cost of a standard pair — and you pay the difference.
-- Frequency: one pair every 3 years, or earlier if you experience vision problems related to screen work.
+- Frequency: one pair every 3 years, or earlier if the optician deems it necessary, for example due to vision problems related to screen work.
 - Not covered: glasses for general everyday use.
 
 ### Bonuses
