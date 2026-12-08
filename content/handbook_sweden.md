@@ -94,7 +94,13 @@ Note: Health Insurance does not include dental and cost of medicines.
 
 ### Terminal Glasses
 
-If the employee needs terminal glasses for their work, they will be provided by the company. Each employee can buy 1 terminal pair of glasses for up to SEK 2500 every 3 years.
+Under Swedish work environment regulations (Arbetsmiljöverkets föreskrifter, AFS 2023:11), employees who work at a computer or display screen for more than one hour per day are entitled to a vision examination and, if needed, glasses adapted to screen work. The company covers what is required for adequate screen work; this benefit is tax-free as a work tool (arbetsredskap) under the Swedish Tax Agency's rules.
+
+- Eye examination: covered by the company, in addition to the glasses allowance. Inform your manager and book an examination at any optician.
+- Glasses: the company pays for an adequate pair of terminal glasses, up to SEK 4000 per pair.
+- Upgrades: if you want glasses beyond the approved amount, you may still use the company allowance toward them, but SEK 4000 per pair is the maximum the company pays — this is the total approved for an adequate set. Any cost above SEK 4000 is paid by the employee.
+- Frequency: one pair every 3 years, or earlier if you experience vision problems related to screen work.
+- Not covered: glasses for general everyday use.
 
 ### Bonuses
 
