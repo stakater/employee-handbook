@@ -98,7 +98,8 @@ Under Swedish work environment regulations (Arbetsmiljöverkets föreskrifter, A
 
 - Eye examination: covered by the company, in addition to the glasses allowance. Inform your manager and book an examination at any optician.
 - Glasses: the company pays for an adequate pair of terminal glasses, up to SEK 4000 per pair.
-- Upgrades: if you want glasses beyond the approved amount, you may still use the company allowance toward them, but SEK 4000 per pair is the maximum the company pays — this is the total approved for an adequate set. Any cost above SEK 4000 is paid by the employee.
+- Upgrades: you are welcome to choose a more expensive pair and pay the difference yourself; the company's contribution never exceeds SEK 4000 per pair.
+- Exceptions: if the vision correction required for your screen work exceeds SEK 4000, contact your manager or HR. The company covers the correction that is actually required, as prescribed following the vision examination.
 - Frequency: one pair every 3 years, or earlier if you experience vision problems related to screen work.
 - Not covered: glasses for general everyday use.
 
