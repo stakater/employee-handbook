@@ -97,9 +97,8 @@ Note: Health Insurance does not include dental and cost of medicines.
 Under Swedish work environment regulations (Arbetsmiljöverkets föreskrifter, AFS 2023:11), employees who work at a computer or display screen for more than one hour per day are entitled to a vision examination and, if needed, glasses adapted to screen work. The company covers what is required for adequate screen work; this benefit is tax-free as a work tool (arbetsredskap) under the Swedish Tax Agency's rules.
 
 - Eye examination: covered by the company, in addition to the glasses allowance. Inform your manager and book an examination at any optician.
-- Glasses: the company pays up to SEK 4000 per pair for terminal glasses needed for your screen work. This is the standard allowance; see Exceptions below if the required correction costs more.
-- Upgrades: you are welcome to choose a more expensive pair and pay the difference yourself; the company's contribution never exceeds SEK 4000 per pair.
-- Exceptions: if the vision correction required for your screen work exceeds SEK 4000, contact your manager or HR. The company covers the correction that is actually required, as prescribed following the vision examination.
+- Glasses: the company covers the vision correction required for your screen work, as prescribed following the vision examination.
+- Upgrades: if you choose a more expensive pair, the company pays up to SEK 4000 per pair — the cost of a standard pair — and you pay the difference.
 - Frequency: one pair every 3 years, or earlier if you experience vision problems related to screen work.
 - Not covered: glasses for general everyday use.
 
